@@ -12,50 +12,40 @@
   </p>
 
   <p align="center">
-  <a href="https://www.emirmutlu.com/">
-    <img
+  <a href="https://www.emirmutlu.com/"><img
       src="./profile/portfolio-em.svg"
       width="48"
       height="48"
       alt="Emir Mutlu Portfolio"
-    />
-  </a>
+    /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/emir-mutlu-9bb136254/">
-    <img
+  <a href="https://www.linkedin.com/in/emir-mutlu-9bb136254/"><img
       src="https://skillicons.dev/icons?i=linkedin"
       width="48"
       height="48"
       alt="Emir Mutlu on LinkedIn"
-    />
-  </a>
+    /></a>
   &nbsp;&nbsp;
-  <a href="https://huggingface.co/emir-mutlu">
-    <img
+  <a href="https://huggingface.co/emir-mutlu"><img
       src="./profile/huggingface.svg"
       width="48"
       height="48"
       alt="Emir Mutlu on Hugging Face"
-    />
-  </a>
+    /></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/emirmutludev">
-    <img
+  <a href="https://x.com/emirmutludev"><img
       src="./profile/x.svg"
       width="48"
       height="48"
       alt="Emir Mutlu on X"
-    />
-  </a>
+    /></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/emir__mutluu/">
-    <img
+  <a href="https://www.instagram.com/emir__mutluu/"><img
       src="https://skillicons.dev/icons?i=instagram"
       width="48"
       height="48"
       alt="Emir Mutlu on Instagram"
-    />
-  </a>
+    /></a>
 </p>
 </div>
 
