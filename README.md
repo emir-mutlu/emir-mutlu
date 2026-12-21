@@ -6,8 +6,8 @@
 
   <p align="center">
     <img
-      src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full+Stack+Web+Development+Enthusiast;Always+Learning+New+Technologies"
-      alt="Typing SVG"
+      src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full+Stack+Web+Development+Enthusiast;AI+%26+Computer+Vision+Developer;Always+Learning+New+Technologies"
+      alt="Emir Mutlu - Computer Science Student, Full Stack Web Developer and AI Developer"
     />
   </p>
 
@@ -26,7 +26,34 @@
       src="https://skillicons.dev/icons?i=linkedin"
       width="48"
       height="48"
-      alt="LinkedIn"
+      alt="Emir Mutlu on LinkedIn"
+    />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://huggingface.co/emir-mutlu">
+    <img
+      src="./profile/huggingface.svg"
+      width="48"
+      height="48"
+      alt="Emir Mutlu on Hugging Face"
+    />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/emirmutludev">
+    <img
+      src="./profile/x.svg"
+      width="48"
+      height="48"
+      alt="Emir Mutlu on X"
+    />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/emir__mutluu/">
+    <img
+      src="https://skillicons.dev/icons?i=instagram"
+      width="48"
+      height="48"
+      alt="Emir Mutlu on Instagram"
     />
   </a>
 </p>
@@ -34,17 +61,28 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Emir Mutlu** — a **Full Stack Web Developer**, **AI Developer**, and **Computer Science student at Dokuz Eylül University**.
+Hi, I'm **Emir Mutlu** — a **Full Stack Web Developer**, **AI Developer**, and **Computer Science student at Dokuz Eylül University** in İzmir, Türkiye.
 
 I enjoy turning ideas into modern, scalable and user-focused applications.  
 My main stack includes **JavaScript, TypeScript, React and Node.js**, and I’m also expanding into **AI-powered applications, LLM-based systems and intelligent software development**.
+
+On the AI side, I work on **computer vision, deep learning and machine learning** with **Python, PyTorch and OpenCV**, and I share my models and live demos on [Hugging Face](https://huggingface.co/emir-mutlu).
+
+🌐 Portfolio: **[emirmutlu.com](https://www.emirmutlu.com/)**
 
 ### 🚀 What I’m focused on
 
 - Building modern full-stack web applications
 - Exploring AI and LLM-powered software
+- Building computer vision and deep learning models
 - Improving software architecture and problem-solving skills
 - Developing real-world projects and production-ready systems
+
+### 🧠 AI Projects
+
+- **[SkyTrack UAV Vision](https://github.com/emir-mutlu/skytrack-uav-vision)** — real-time target detection, tracking and operator-confirmed lock for UAVs with MAVLink gimbal control (YOLO11, OpenCV) · [Live demo](https://huggingface.co/spaces/emir-mutlu/skytrack-uav-vision)
+- **[Chest X-ray Pneumonia Assistant](https://github.com/emir-mutlu/pneumonia-cxr-detection)** — a ConvNeXt pneumonia detector with Grad-CAM heatmaps that runs entirely in the browser (PyTorch) · [Live demo](https://huggingface.co/spaces/emir-mutlu/pneumonia-cxr-detection)
+- **[Amiral Battı Battleship Agents](https://github.com/emir-mutlu/amiral-batti-agent)** — AI agents that hunt a hidden fleet with constraint satisfaction, Monte Carlo sampling and deep Q-learning · [Live demo](https://amiral-batti-agent.streamlit.app/)
 
 ---
 
@@ -72,6 +110,15 @@ My main stack includes **JavaScript, TypeScript, React and Node.js**, and I’m 
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
@@ -96,7 +143,7 @@ My main stack includes **JavaScript, TypeScript, React and Node.js**, and I’m 
 <p align="center">
   <img
     src="./profile/stats.svg"
-    alt="Emir's GitHub Stats"
+    alt="Emir Mutlu's GitHub Stats"
   />
 </p>
 
@@ -105,6 +152,6 @@ My main stack includes **JavaScript, TypeScript, React and Node.js**, and I’m 
 <p align="center">
   <img
     src="./profile/top-langs.svg"
-    alt="Top Languages"
+    alt="Emir Mutlu's Most Used Languages"
   />
 </p>
